@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:tc:postgresql:16://localhost:5432/idempay_test
+    username: idempay
+    password: idempay
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc.time_zone: UTC
+  flyway:
+    enabled: true
+
+app:
+  jwt:
+    secret: dGVzdC1zZWNyZXQta2V5LWZvcml0Z2VuLW9ubHktbm90LXByb2R1Y3Rpb24=
+    expiration-ms: 3600000
